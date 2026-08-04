@@ -1,0 +1,135 @@
+*{
+    margin:0;
+    paddinG:0;
+
+}
+body{
+    background-color:#F7F3EE;
+}
+
+nav{
+    background-color: #4A2C40;
+    padding: 20px 0;
+}
+.aj-active{
+    display:flex-inline;
+
+}
+.container{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding: 0 20px;
+
+}
+.container .logo{
+    color:#fff;
+    font-size:30px;
+    font-weight:700;
+    text-transform:uppercase;
+    text-decoration:none;
+}
+.container ul{
+    display:flex;
+    list-style:none;
+}
+.container ul li{
+    margin:0 10px;
+}
+.container ul li a{
+    color:#fff;
+    text-decoration:none;
+    font-size:18px;
+    font-weight:500;
+    padding:8px 15px;
+    border-radius:5px;
+    transition:all 0.3s ease;
+}
+.container ul li a:hover{
+    color:#C58F84
+}
+
+.container ul li a.active{
+color:#C58F84
+
+    }
+
+.main-content h2{
+display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 100px;
+    font-size: 32px;
+    color:#5C5C5C;
+    padding-top: 150px;
+}
+
+.main-content p{
+    display:flex;
+    color:#6B625C;
+    font-size:24px;
+    padding-top:15px;
+    justify-content:center;
+    align-items:center;
+
+
+}
+.button-container{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    padding-top: 23px;
+    padding:50px;
+
+
+}
+button{
+    padding:15px 40px;
+    align-items: center;
+    background:transparent;
+    border:2px solid #e1159d;
+    border-color: #4A2C40;
+    color:rgb(170, 148, 25);
+
+
+
+}
+button:hover{
+    background:#4A2C40;
+
+}
+.button-container.active {
+    color: #4A2C40;
+}
+.image-container{
+    display:grid;
+    grid-template-columns: repeat(4,1fr);
+    gap:20px;
+
+}
+.image-container img{
+    height:300px;
+    width:100%;
+    object-fit: cover;
+}
+.sets{
+    display:flex;
+    align-items: center;
+    justify-content: center;
+}
+.bout{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    height:100vh;
+}
+.ind-boxes{
+    display:grid;
+    grid-template-columns: repeat(3,1fr);
+    grid: template rows 500px;
+    gap:50px;
+}
+.box1{
+
+
+}
